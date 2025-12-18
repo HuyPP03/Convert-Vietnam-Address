@@ -1,0 +1,20 @@
+[project]
+name = "convert-vietnam-address"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=1.12.0",
+    "bitsandbytes>=0.49.0",
+    "dotenv>=0.9.9",
+    "gradio>=6.1.0",
+    "langchain>=1.2.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.2",
+    "langchain-huggingface>=1.2.0",
+    "langchain-openai>=1.1.5",
+    "torch>=2.9.1",
+    "transformers>=4.57.3",
+    "vietnamadminunits>=1.0.4",
+]
